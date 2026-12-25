@@ -1,0 +1,10 @@
+build/
+cmake-build-*/
+*.vpk
+*.zip
+*.o
+*.a
+*.elf
+.vscode/
+.idea/
+.DS_Store
